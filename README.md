@@ -4,7 +4,7 @@ A free, static page that helps a small business review a payee list before filin
 
 It runs entirely in the browser. The payee list is not uploaded. The page does not file a return.
 
-Live page: https://virgilrenfroe.github.io/1099-readiness-check/
+Live page: https://shopconvergence.com/1099-check/
 
 ## What you can do
 
