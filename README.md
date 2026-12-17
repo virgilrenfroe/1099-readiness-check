@@ -29,3 +29,7 @@ node --test
 `.github/workflows/pages.yml` deploys this site from `main` with `actions/deploy-pages`.
 
 In the repository settings, open **Pages** and set the source to **GitHub Actions** if it is not already set that way. The live URL above stays empty until that source is selected.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
